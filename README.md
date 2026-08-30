@@ -1,1 +1,2 @@
 # BLUEY
+Author - Sameer Pandey 
